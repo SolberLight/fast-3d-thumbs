@@ -1,0 +1,4 @@
+LIBRARY fast3dthumbs
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

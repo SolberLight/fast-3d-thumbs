@@ -1,0 +1,12 @@
+# build output
+*.dll
+*.exe
+*.lib
+*.exp
+*.pdb
+obj/
+dist/
+
+# per-machine install state
+previous_handlers.json
+backup_*.reg
